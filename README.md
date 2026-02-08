@@ -85,7 +85,7 @@ tanghulu-master-wiki/
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/tanghulu-master-wiki.git
+git clone https://github.com/Jhonhob/tanghulumaster.git
 cd tanghulu-master-wiki
 ```
 
@@ -207,5 +207,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Contact
 
 - **Website**: [tanghulumaster.com](https://tanghulumaster.com)
-- **Issues**: [GitHub Issues](https://github.com/yourusername/tanghulu-master-wiki/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/tanghulu-master-wiki/discussions)
+- **Issues**: [GitHub Issues](https://github.com/Jhonhob/tanghulumaster/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/Jhonhob/tanghulumaster/discussions)
